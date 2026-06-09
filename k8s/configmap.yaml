@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: webapp
+data:
+  BACKEND_URL: http://backend-service:5000
+
+
+  
